@@ -40,8 +40,8 @@ with col2:
     st.markdown("[Streamlit](https://streamlit.io)")
 #Вкладка 3
 with tab3:
-st.header("🎮 Мої улюблені ігри")
-st.write(
+    st.header("🎮 Мої улюблені ігри")
+    st.write(
 "У цьому розділі представлені мої улюблені відеоігри. "
 "Кожна з них цікава по-своєму!"
 )
