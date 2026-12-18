@@ -12,7 +12,7 @@ tab1, tab2, tab3 = st.tabs([
 "🎮 Мої улюблені ігри"
 ])
 #Вкладка 1
- with tab1:
+with tab1:
  st.header("🌡️ Конвертер температури")
  st.write("Перетворюй температуру з градусів Цельсія у Фаренгейти.")
  temperature = st.number_input(
