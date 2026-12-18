@@ -11,19 +11,19 @@ tab1, tab2, tab3 = st.tabs([
 "🔗 Корисні посилання",
 "🎮 Мої улюблені ігри"
 ])
-Вкладка 1
-with tab1:
-st.header("🌡️ Конвертер температури")
-st.write("Перетворюй температуру з градусів Цельсія у Фаренгейти.")
-temperature = st.number_input(
-    "Введи температуру в °C:",
-    value=0.0
-)
+#Вкладка 1
+ with tab1:
+ st.header("🌡️ Конвертер температури")
+ st.write("Перетворюй температуру з градусів Цельсія у Фаренгейти.")
+ temperature = st.number_input(
+     "Введи температуру в °C:",
+     value=0.0
+ )
 
 if st.button("Конвертувати"):
     fahrenheit = temperature * 9 / 5 + 32
     st.success(f"Результат: {fahrenheit:.1f} °F")
-Вкладка 2
+#Вкладка 2
 with tab2:
 st.header("🔗 Корисні посилання")
 st.write("Тут зібрані корисні сайти для навчання та роботи.")
@@ -38,7 +38,7 @@ with col2:
     st.subheader("💻 Технології")
     st.markdown("[GitHub](https://github.com)")
     st.markdown("[Streamlit](https://streamlit.io)")
-Вкладка 3
+#Вкладка 3
 with tab3:
 st.header("🎮 Мої улюблені ігри")
 st.write(
